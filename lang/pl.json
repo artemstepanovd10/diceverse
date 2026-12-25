@@ -136,11 +136,11 @@
 "134": "Jeśli karta trafia wszystkich na heksie, zacznij od najwyższego poziomu.",
 "135": "Częste pytania",
 "136": "Masz jeszcze pytanie?",
-"137": "Napisz je tutaj. Przycisk otworzy gotowy e‑mail w twojej poczcie, wystarczy nacisnąć „Wyślij”.",
+"137": "Napisz do nas i zostaw swój e‑mail, żebyśmy mogli odpowiedzieć.",
 "138": "Twoje pytanie",
-"139": "Otwórz e‑mail",
-"140": "Skopiuj pytanie",
-"141": "E‑mail się nie otworzył? Skopiuj pytanie i wyślij je na adres",
+"139": "Twój e‑mail",
+"140": "Wyślij",
+"141": "Albo napisz bezpośrednio na adres",
 "142": "Autor Yury Lanovenchik, ilustracje Tramdrey, wydawca Shvili Games",
 "143": "Kultyści",
 "144": "Obcy",
@@ -904,6 +904,8 @@
 "913": "Wszystkie moje jednostki są w ładowni UFO. Czy wciąż gram?",
 "914": "Nie. Jeśli na planszy nie ma żadnej twojej jednostki, przegrywasz.",
 "915": "Najpierw napisz pytanie.",
-"916": "Pytanie skopiowane.",
-"917": "Nie udało się skopiować. Zaznacz tekst i skopiuj go ręcznie."
+"916": "Sprawdź swój adres e‑mail.",
+"917": "Wysyłanie…",
+"918": "Pytanie wysłane. Dziękujemy!",
+"919": "Nie udało się wysłać. Spróbuj ponownie albo napisz do nas bezpośrednio na adres poniżej."
 }

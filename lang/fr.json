@@ -136,11 +136,11 @@
 "134": "Si une carte touche tout le monde sur une case, commencez par le plus haut niveau.",
 "135": "Questions fréquentes",
 "136": "Encore une question ?",
-"137": "Écrivez-la ici. Le bouton ouvre un e‑mail tout prêt dans votre messagerie, il ne reste qu’à l’envoyer.",
+"137": "Écrivez-nous et laissez votre e‑mail pour que nous puissions répondre.",
 "138": "Votre question",
-"139": "Ouvrir l’e‑mail",
-"140": "Copier la question",
-"141": "L’e‑mail ne s’ouvre pas ? Copiez la question et envoyez-la à",
+"139": "Votre e‑mail",
+"140": "Envoyer",
+"141": "Ou écrivez directement à",
 "142": "Auteur Yury Lanovenchik, illustrations Tramdrey, éditeur Shvili Games",
 "143": "Cultistes",
 "144": "Aliens",
@@ -904,6 +904,8 @@
 "913": "Toutes mes unités sont dans la soute de l’OVNI. Suis-je encore en jeu ?",
 "914": "Non. Si aucune de vos unités n’est sur le plateau, vous perdez.",
 "915": "Écrivez d’abord votre question.",
-"916": "Question copiée.",
-"917": "La copie n’a pas marché. Sélectionnez le texte et copiez-le à la main."
+"916": "Vérifiez votre adresse e‑mail.",
+"917": "Envoi en cours…",
+"918": "Votre question est envoyée. Merci !",
+"919": "L’envoi a échoué. Réessayez ou écrivez-nous directement à l’adresse ci-dessous."
 }

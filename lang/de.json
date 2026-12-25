@@ -136,11 +136,11 @@
 "134": "Trifft eine Karte alle auf einem Feld, beginne mit der höchsten Stufe.",
 "135": "Häufige Fragen",
 "136": "Noch eine Frage?",
-"137": "Schreib sie hier auf. Der Button öffnet eine fertige E‑Mail in deinem Mailprogramm, du musst nur noch auf „Senden“ drücken.",
+"137": "Schreib uns und gib deine E‑Mail-Adresse an, damit wir antworten können.",
 "138": "Deine Frage",
-"139": "E‑Mail öffnen",
-"140": "Frage kopieren",
-"141": "Keine E‑Mail geöffnet? Kopiere die Frage und schick sie an",
+"139": "Deine E‑Mail-Adresse",
+"140": "Senden",
+"141": "Oder schreib direkt an",
 "142": "Autor Yury Lanovenchik, Illustration Tramdrey, Verlag Shvili Games",
 "143": "Kultisten",
 "144": "Aliens",
@@ -904,6 +904,8 @@
 "913": "Alle meine Einheiten sind im Laderaum des UFOs. Bin ich noch im Spiel?",
 "914": "Nein. Steht keine deiner Einheiten auf dem Spielplan, verlierst du.",
 "915": "Schreib zuerst deine Frage auf.",
-"916": "Frage kopiert.",
-"917": "Kopieren hat nicht geklappt. Markiere den Text und kopiere ihn von Hand."
+"916": "Prüfe deine E‑Mail-Adresse.",
+"917": "Wird gesendet…",
+"918": "Deine Frage ist gesendet. Danke!",
+"919": "Das Senden hat nicht geklappt. Versuch es noch einmal oder schreib uns direkt an die Adresse unten."
 }

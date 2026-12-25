@@ -307,7 +307,7 @@ button,input,select{font-family:inherit!important}button{font:800 16px/1.2 Mulis
 <div><h3><span data-t="129">Easy to forget</span></h3><ul><li><span data-t="130">A hex holds up to 5 Units, no more than 3 from one player. Bases do not count toward this limit.</span></li><li><span data-t="131">A Unit may not enter the same hex twice in a turn. It may pass through a full hex, but not stop there.</span></li><li><span data-t="132">“Unit” on a card does not mean a Base.</span></li><li><span data-t="133">Check the bonus condition after the Basic Action.</span></li><li><span data-t="134">If a card hits everyone in a hex, start with the highest level.</span></li></ul></div></div></div></section>
 
 <style>
-.faq{background:var(--panel)}.ask{margin-top:44px;background:#ffffff12;border-radius:14px;padding:clamp(18px,3vw,32px);max-width:760px}.ask p{margin:8px 0 0;font-size:17px}.ask label{display:block;font-weight:800;margin:18px 0 8px}.ask textarea{display:block;width:100%;font-family:inherit;font-size:17px;line-height:1.5;padding:12px 14px;border:3px solid var(--y);border-radius:10px;background:#fff;color:#14120a;resize:vertical;min-height:120px}.ab{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}.ab .bk{padding:0 20px;min-height:48px;border-radius:8px;background:#ffffff1f}.as:not(:empty){font-weight:800;color:var(--y)}.an a{color:var(--y);font-weight:800;overflow-wrap:anywhere}.faq details{border-top:1px solid #ffffff2b;padding:4px 0}.faq details:last-child{border-bottom:1px solid #ffffff2b}
+.faq{background:var(--panel)}.qf{margin-top:44px;background:#ffffff12;border-radius:14px;padding:clamp(18px,3vw,32px);max-width:760px}.qf p{margin:8px 0 0;font-size:17px}.qf label{display:block;font-weight:800;margin:18px 0 8px}.qf textarea,.qf input[type=email]{display:block;width:100%;font-family:inherit;font-size:17px;line-height:1.5;padding:12px 14px;border:3px solid var(--y);border-radius:10px;background:#fff;color:#14120a;resize:vertical;min-height:52px}.qf textarea{min-height:120px}.qf .go{margin-top:18px;border:0;cursor:pointer}.qf .go:disabled{opacity:.6;cursor:default}.hp{position:absolute;left:-9999px;width:1px;height:1px}.as:not(:empty){font-weight:800;color:var(--y)}.an a{color:var(--y);font-weight:800;overflow-wrap:anywhere}.faq details{border-top:1px solid #ffffff2b;padding:4px 0}.faq details:last-child{border-bottom:1px solid #ffffff2b}
 .faq summary{font-weight:800;font-size:19px;padding:14px 36px 14px 0;cursor:pointer;list-style:none;position:relative}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";position:absolute;right:4px;top:8px;font-size:28px;color:var(--y)}.faq [open] summary::after{content:"–"}
 .faq details p{max-width:68ch}.fq{columns:2;column-gap:clamp(28px,5vw,72px);margin-top:26px}.fq details{break-inside:avoid}
 @media(max-width:800px){.fq{columns:1}}
@@ -315,7 +315,7 @@ footer{padding:36px max(5vw,16px);text-align:center;font-size:15px;color:#b9c6da
 dialog{border:0;background:none;padding:12px;max-width:96vw;max-height:96vh;margin:auto}dialog::backdrop{background:#04070ee8}dialog img{max-width:min(92vw,1300px);max-height:90vh;margin:auto;border-radius:14px}
 </style>
 <section class="band faq" id="faq"><div class="in"><h2><span data-t="135">Common questions</span></h2><div class="fq" id="fq"></div>
-<form class="ask" id="ask" novalidate><h3><span data-t="136">Still have a question?</span></h3><p><span data-t="137">Write it here. The button opens a ready email in your mail app, and all you do is press Send.</span></p><label for="askq"><span data-t="138">Your question</span></label><textarea id="askq" rows="4" maxlength="1200"></textarea><div class="ab"><a class="go" id="askm" href="mailto:artem@shvili.games" target="_blank" rel="noopener"><span data-t="139">Open the email</span></a><button type="button" class="bk" id="askc"><span data-t="140">Copy the question</span></button></div><p class="as" id="asks" aria-live="polite"></p><p class="an"><span data-t="141">No email opened? Copy the question and send it to</span> <a href="mailto:artem@shvili.games" target="_blank" rel="noopener">artem@shvili.games</a></p></form></div></section>
+<form class="qf" id="ask" novalidate><h3><span data-t="136">Still have a question?</span></h3><p><span data-t="137">Write to us and leave your email, so we can reply.</span></p><label for="askq"><span data-t="138">Your question</span></label><textarea id="askq" rows="4" maxlength="1200"></textarea><label for="aske"><span data-t="139">Your email</span></label><input id="aske" type="email" autocomplete="email" inputmode="email" maxlength="200"><input class="hp" id="askh" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="go" id="askb"><span data-t="140">Send</span></button><p class="as" id="asks" aria-live="polite"></p><p class="an"><span data-t="141">Or write directly to</span> <a id="askm" href="mailto:artem@shvili.games" target="_blank" rel="noopener">artem@shvili.games</a></p></form></div></section>
 <footer><img src="img/logo.webp" alt="Diceverse"><p><span data-t="142">Designer Yury Lanovenchik, artist Tramdrey, publisher Shvili Games</span></p></footer>
 <dialog id="dlg"><img alt=""></dialog>
 
@@ -818,11 +818,19 @@ hsh();
 $('#fq').innerHTML=Q.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
 
 /* zoom */
-/* question form: the page itself cannot send mail, it prepares an email */
-{const q=$('#askq'),a=$('#askm'),st=$('#asks'),u='mailto:artem@shvili.games',up=()=>{const t=q.value.trim();a.href=u+(t?'?subject='+encodeURIComponent('Diceverse: question')+'&body='+encodeURIComponent(t):'')};
- q.oninput=()=>{st.innerHTML='';up()};up();const need=()=>{if(q.value.trim())return false;st.innerHTML=`<span data-t="915">Write your question first.</span>`;q.focus();return true};
- $('#ask').onsubmit=e=>e.preventDefault();a.addEventListener('click',e=>{up();if(need())e.preventDefault()});
- $('#askc').onclick=async()=>{if(need())return;try{await navigator.clipboard.writeText(q.value.trim());st.innerHTML=`<span data-t="916">Question copied.</span>`}catch{q.focus();q.select();st.innerHTML=`<span data-t="917">Copying did not work. Select the text and copy it by hand.</span>`}}}
+/* question form: goes to the mailbox through formsubmit.co; if that is blocked, the direct address stays */
+{const q=$('#askq'),em=$('#aske'),b=$('#askb'),st=$('#asks'),a=$('#askm'),u='mailto:artem@shvili.games';
+ const up=()=>{const t=q.value.trim();a.href=u+(t?'?subject='+encodeURIComponent('Diceverse: question')+'&body='+encodeURIComponent(t):'')};
+ q.oninput=()=>{up();st.innerHTML=''};em.oninput=()=>st.innerHTML='';up();
+ $('#ask').onsubmit=async e=>{e.preventDefault();if(b.disabled)return;
+  if(!q.value.trim()){st.innerHTML=`<span data-t="915">Write your question first.</span>`;q.focus();return}
+  if(!em.value.trim()||!em.checkValidity()){st.innerHTML=`<span data-t="916">Check your email address.</span>`;em.focus();return}
+  b.disabled=true;st.innerHTML=`<span data-t="917">Sending…</span>`;
+  try{const r=await fetch('https://formsubmit.co/ajax/artem@shvili.games',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},signal:AbortSignal.timeout(20000),
+    body:JSON.stringify({question:q.value.trim(),email:em.value.trim(),language:document.documentElement.lang,_subject:'Diceverse: question from the rules page',_template:'box',_captcha:'false',_honey:$('#askh').value})});
+   const d=await r.json();if(!r.ok||String(d.success)!=='true')throw 0;q.value='';up();st.innerHTML=`<span data-t="918">Your question is sent. Thank you!</span>`}
+  catch{st.innerHTML=`<span data-t="919">It could not be sent. Try again, or write to us directly at the address below.</span>`}
+  b.disabled=false}}
 const D=$('#dlg');addEventListener('click',e=>{const z=e.target.closest('.zoom');if(z){const i=z.querySelector('img');D.firstElementChild.src=i.src;D.firstElementChild.alt=i.alt;D.showModal()}});D.onclick=()=>D.close();
 }
 </script>

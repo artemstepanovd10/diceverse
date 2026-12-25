@@ -136,11 +136,11 @@
 "134": "If a card hits everyone in a hex, start with the highest level.",
 "135": "Common questions",
 "136": "Still have a question?",
-"137": "Write it here. The button opens a ready email in your mail app, and all you do is press Send.",
+"137": "Write to us and leave your email, so we can reply.",
 "138": "Your question",
-"139": "Open the email",
-"140": "Copy the question",
-"141": "No email opened? Copy the question and send it to",
+"139": "Your email",
+"140": "Send",
+"141": "Or write directly to",
 "142": "Designer Yury Lanovenchik, artist Tramdrey, publisher Shvili Games",
 "143": "Cultists",
 "144": "Aliens",
@@ -904,6 +904,8 @@
 "913": "All my Units are in the UFO’s hold. Am I still in?",
 "914": "No. If none of your Units are on the board, you lose.",
 "915": "Write your question first.",
-"916": "Question copied.",
-"917": "Copying did not work. Select the text and copy it by hand."
+"916": "Check your email address.",
+"917": "Sending…",
+"918": "Your question is sent. Thank you!",
+"919": "It could not be sent. Try again, or write to us directly at the address below."
 }

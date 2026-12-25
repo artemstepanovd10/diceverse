@@ -136,11 +136,11 @@
 "134": "Si una carta golpea a todos en una casilla, empieza por el nivel más alto.",
 "135": "Preguntas frecuentes",
 "136": "¿Te queda alguna duda?",
-"137": "Escríbela aquí. El botón abre un correo ya listo en tu aplicación de correo y solo tienes que enviarlo.",
+"137": "Escríbenos y deja tu correo para que podamos responderte.",
 "138": "Tu pregunta",
-"139": "Abrir el correo",
-"140": "Copiar la pregunta",
-"141": "¿No se abrió el correo? Copia la pregunta y envíala a",
+"139": "Tu correo",
+"140": "Enviar",
+"141": "O escribe directamente a",
 "142": "Autor Yury Lanovenchik, ilustraciones Tramdrey, editorial Shvili Games",
 "143": "Cultistas",
 "144": "Alienígenas",
@@ -904,6 +904,8 @@
 "913": "Todas mis unidades están en la bodega del OVNI. ¿Sigo en juego?",
 "914": "No. Si ninguna de tus unidades está en el tablero, pierdes.",
 "915": "Primero escribe tu pregunta.",
-"916": "Pregunta copiada.",
-"917": "No se pudo copiar. Selecciona el texto y cópialo a mano."
+"916": "Revisa tu dirección de correo.",
+"917": "Enviando…",
+"918": "Tu pregunta se ha enviado. ¡Gracias!",
+"919": "No se pudo enviar. Inténtalo de nuevo o escríbenos directamente a la dirección de abajo."
 }
